@@ -1,53 +1,142 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My Site</title>
+  <title>~* WELCOME TO MY SITE *~</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background-color: #111827; /* Dark background */
-      color: #f3f4f6;            /* Light text */
-      max-width: 700px;
-      margin: 60px auto;
-      padding: 20px;
+      background-color: #000022;
+      background-image: radial-gradient(#ffffff 1px, transparent 1px),
+                        radial-gradient(#00ffcc 1px, transparent 1px);
+      background-size: 50px 50px;
+      background-position: 0 0, 25px 25px;
+      color: #00ff66;
+      font-family: "Courier New", Courier, monospace;
       text-align: center;
+      margin: 0;
+      padding: 20px;
     }
-    h1 {
-      color: #60a5fa;
-      font-size: 2.5em;
-      margin-bottom: 10px;
+
+    /* Classic Scrolling Marquee Banner */
+    .marquee-box {
+      background-color: #000;
+      border: 2px inset #c0c0c0;
+      color: #ffff00;
+      font-weight: bold;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 6px 0;
+      margin: 0 auto 20px auto;
+      max-width: 750px;
     }
-    p {
-      font-size: 1.1em;
-      color: #d1d5db;
-    }
-    .buttons {
-      margin-top: 30px;
-    }
-    a.button {
+    .marquee-text {
       display: inline-block;
-      margin: 8px;
-      padding: 12px 24px;
-      background-color: #2563eb;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
+      padding-left: 100%;
+      animation: scroll-left 14s linear infinite;
+    }
+    @keyframes scroll-left {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Main Retro Box */
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+      background-color: #0a0a1a;
+      border: 4px ridge #c0c0c0;
+      padding: 25px;
+    }
+
+    h1 {
+      color: #ff00ff;
+      text-shadow: 2px 2px #00ffff;
+      font-size: 2.2em;
+      margin-bottom: 5px;
+    }
+
+    /* Classic Blink Effect */
+    .blink {
+      animation: blinker 1s step-start infinite;
+      color: #ff3333;
       font-weight: bold;
     }
-    a.button:hover {
-      background-color: #1d4ed8;
+    @keyframes blinker {
+      50% { opacity: 0; }
+    }
+
+    /* Windows 95/98 Beveled Buttons */
+    .nav {
+      margin: 25px 0;
+    }
+    a.retro-btn {
+      display: inline-block;
+      background-color: #c0c0c0;
+      color: #000000;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      padding: 8px 18px;
+      margin: 6px;
+      border: 3px outset #ffffff;
+    }
+    a.retro-btn:active {
+      border: 3px inset #808080;
+    }
+
+    /* Retro Hit Counter */
+    .counter {
+      display: inline-block;
+      background-color: #000000;
+      border: 2px inset #808080;
+      color: #ff0000;
+      font-family: "Courier New", monospace;
+      font-size: 1.2em;
+      letter-spacing: 3px;
+      padding: 4px 10px;
+      margin-top: 10px;
+    }
+
+    hr {
+      border: 0;
+      height: 3px;
+      background: linear-gradient(to right, #ff00ff, #00ffff, #ffff00, #00ff66);
+      margin: 20px 0;
     }
   </style>
 </head>
 <body>
 
-  <h1>Welcome to the Deeptaint.</h1>
-  <p>A random hangout spot with projects, links, and stuff I'm building.</p>
+  <div class="marquee-box">
+    <div class="marquee-text">
+      *** WELCOME TO MY CORNER OF THE NET *** BEST VIEWED IN NETSCAPE NAVIGATOR 4.0 *** CHECK OUT THE SECRET ROOM & RETRO ANIME GALLERY ***
+    </div>
+  </div>
 
-  <div class="buttons">
-    <a class="button" href="about.html">About Me</a>
-    <a class="button" href="stuff.html">Random Stuff</a>
-    <a class="button" href="secret.html">Secret Page</a>
+  <div class="container">
+    <h1>MY RETRO HQ</h1>
+    <p class="blink">[ UNDER CONSTRUCTION ]</p>
+    <p>Old-school anime, random projects, and hidden files.</p>
+
+    <hr>
+
+    <div class="nav">
+      <a class="retro-btn" href="about.html">About Me</a>
+      <a class="retro-btn" href="gallery.html">Anime Gallery</a>
+      <a class="retro-btn" href="secret.html">Secret Room</a>
+    </div>
+
+    <!-- Drop any uploaded GIF right here! -->
+    <!-- <img src="akira.gif" alt="Akira GIF" style="max-width: 100%; border: 2px solid #00ffff;"> -->
+
+    <hr>
+
+    <p style="font-size: 0.9em; color: #c0c0c0;">
+      You are visitor number:<br>
+      <span class="counter">000428</span>
+    </p>
+    <p style="font-size: 0.8em; color: #888;">
+      Last updated: Dec 2026
+    </p>
   </div>
 
 </body>
